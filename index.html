@@ -8,13 +8,7 @@
   gtag("config", "G-ERYYE1R633");
 </script>
 <!-- Microsoft Clarity -->
-<script type="text/javascript">
-    (function(c,l,a,r,i,t,y){
-        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
-        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
-        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
-    })(window, document, "clarity", "script", "y5d4l2rwmo");
-</script>
+<script src="clarity.js"></script>
 
 
 
@@ -2593,9 +2587,34 @@
       font-size: clamp(4rem, 10vw, 9.5rem);
       line-height: 0.95;
       letter-spacing: -0.03em;
-      margin: 1.5rem 0 4.5rem;
+      margin: 1.5rem 0 1.5rem;
     }
     .ct-headline em { color: var(--accent); }
+
+    .ct-book {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: auto;
+      margin: 0 0 2.75rem;
+      padding: 0.55em 1.15em 0.62em;
+      border: 0;
+      border-radius: 0;
+      background: #111110;
+      color: #ffffff;
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-style: italic;
+      font-weight: 400;
+      font-size: 1.2rem;
+      letter-spacing: 0.01em;
+      line-height: 1.15;
+      text-decoration: none;
+      text-transform: none;
+      white-space: nowrap;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+    .ct-book:hover { background: var(--accent); }
 
     .ct-links {
       display: flex;
@@ -2702,7 +2721,7 @@
 
       .ct-headline {
         font-size: clamp(3rem, 11vw, 6rem);
-        margin: 1.2rem 0 3rem;
+        margin: 1.2rem 0 1.2rem;
       }
       .ct-links {
         gap: 1.4rem;
@@ -2913,16 +2932,20 @@
       #about {
         grid-template-columns: 1fr;
         gap: 1.7rem;
-        padding-top: 8vh;
-        padding-bottom: 8vh;
+        min-width: 0;
+        padding-top: 7vh;
+        padding-bottom: 7vh;
       }
       .about-photo-wrap {
         width: 100%;
+        max-width: 100%;
+        min-width: 0;
         height: auto;
         margin: 0 auto;
         display: flex;
         flex-direction: column;
         align-items: center;
+        box-sizing: border-box;
       }
       .about-photo {
         width: 200px;
@@ -2933,16 +2956,21 @@
       }
       .about-text-col {
         text-align: left;
+        min-width: 0;
+        max-width: 100%;
       }
       .visa-tag {
         position: static;
         margin-top: 0.9rem !important;
-        width: auto;
-        max-width: none;
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        box-sizing: border-box;
         padding: 0.45rem 0.7rem;
         font-size: 0.52rem;
-        letter-spacing: 0.11em;
-        white-space: nowrap;
+        letter-spacing: 0.08em;
+        white-space: normal;
+        flex-wrap: wrap;
         text-align: center;
         justify-content: center;
         line-height: 1.45;
@@ -3000,7 +3028,12 @@
       }
       .ct-headline {
         font-size: clamp(2.3rem, 14vw, 4rem);
-        margin: 0.9rem 0 2rem;
+        margin: 0.9rem 0 1.1rem;
+      }
+      .ct-book {
+        font-size: 1.05rem;
+        margin-bottom: 2rem;
+        padding: 0.5em 1.05em 0.58em;
       }
       .ct-links {
         gap: 0.9rem;
@@ -3971,7 +4004,11 @@
       <h2 class="ct-headline display reveal in" style="transition-delay: 0.8s;">
         START A<br><em>MISSION</em><br>TOGETHER.
       </h2>
-      <div class="ct-links reveal in" style="transition-delay: 0.9s;">
+      <a class="ct-book reveal in" style="transition-delay: 0.9s;"
+         href="https://calendar.app.google/7BeKQYs7pPUZeNdK7"
+         data-i18n="contact.book"
+         target="_blank" rel="noopener noreferrer">Book a meeting</a>
+      <div class="ct-links reveal in" style="transition-delay: 1s;">
         <a class="ct-link" href="mailto:rowanlin801229@gmail.com" data-i18n="contact.email">Email</a>
         <span class="ct-sep"></span>
         <a class="ct-link" href="https://www.linkedin.com/in/rowanlin1229/" target="_blank" rel="me noopener" data-i18n="contact.linkedin">LinkedIn</a>
